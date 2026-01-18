@@ -1,0 +1,11 @@
+1. Why does `await page.query_selector_all(...)[ :5 ]` raise a coroutine error in async Playwright, and what is the correct async pattern to limit extracted elements?
+
+3. How can I safely extract optional fields like author names and image URLs in Playwright while ensuring the JSON output remains consistent?
+
+4. The Cartoon of the Day is located at `/cartoon`. How do I identify the most recent cartoon in the DOM and extract its title, author, and image URL reliably?
+
+5. The cartoon title and author are combined in a single `<span>` separated by a dash (`-`). What is a safe and clean way to parse this text?
+
+6. Why does Playwright throw `TargetClosedError` during element queries, and how should browser/page lifecycle be managed in an async scraper?
+
+7. How can Cursor IDE be used to inspect the DOM, validate selectors, and iteratively refine a Playwright scraping script efficiently?
